@@ -1,0 +1,3814 @@
+{
+    "objectIdFieldName": "OBJECTID",
+    "uniqueIdField": {
+        "name": "OBJECTID",
+        "isSystemMaintained": true
+    },
+    "globalIdFieldName": "GlobalID",
+    "serverGens": {
+        "minServerGen": 7382385,
+        "serverGen": 7382385
+    },
+    "geometryType": "esriGeometryPolygon",
+    "spatialReference": {
+        "wkid": 102685,
+        "latestWkid": 2248
+    },
+    "fields": [
+        {
+            "name": "parkName",
+            "type": "esriFieldTypeString",
+            "alias": "parkName",
+            "sqlType": "sqlTypeOther",
+            "length": 254,
+            "domain": null,
+            "defaultValue": null
+        },
+        {
+            "name": "parkAddr",
+            "type": "esriFieldTypeString",
+            "alias": "parkAddr",
+            "sqlType": "sqlTypeOther",
+            "length": 254,
+            "domain": null,
+            "defaultValue": null
+        },
+        {
+            "name": "prkAcreage",
+            "type": "esriFieldTypeDouble",
+            "alias": "prkAcreage",
+            "sqlType": "sqlTypeOther",
+            "domain": null,
+            "defaultValue": null
+        },
+        {
+            "name": "parkClass",
+            "type": "esriFieldTypeString",
+            "alias": "parkClass",
+            "sqlType": "sqlTypeOther",
+            "length": 254,
+            "domain": null,
+            "defaultValue": null
+        },
+        {
+            "name": "parkOprtr",
+            "type": "esriFieldTypeString",
+            "alias": "parkOprtr",
+            "sqlType": "sqlTypeOther",
+            "length": 254,
+            "domain": null,
+            "defaultValue": null
+        },
+        {
+            "name": "bcrpAmnty",
+            "type": "esriFieldTypeString",
+            "alias": "bcrpAmnty",
+            "sqlType": "sqlTypeOther",
+            "length": 255,
+            "domain": null,
+            "defaultValue": null
+        }
+    ],
+    "features": [
+        {
+            "attributes": {
+                "parkName": "26th Street Green",
+                "parkAddr": "221-229 E 26th St",
+                "prkAcreage": 0.12658439151833567,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Department of Transportation",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "32nd Street Park",
+                "parkAddr": "301 E 32nd St",
+                "prkAcreage": 0.16872145494136057,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "701 E Preston Greens Space",
+                "parkAddr": "701 E Preston St",
+                "prkAcreage": 0.026727897729093713,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Adams Park",
+                "parkAddr": "1530 Montpelier St",
+                "prkAcreage": 0.622843283125216,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Alexander Odum Park",
+                "parkAddr": "3111 Presstman St",
+                "prkAcreage": 1.357205775244789,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Alhambra Park",
+                "parkAddr": "5200 Alhambra Ave",
+                "prkAcreage": 0.99276909557346082,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Ana Maria's Garden",
+                "parkAddr": "1517 Eutaw Pl",
+                "prkAcreage": 0.043088591036270163,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Bolton Hill Community Association",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Anchorage Promenade Park",
+                "parkAddr": "2339 Boston St (Rear)",
+                "prkAcreage": 0.29676309566690612,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Andover & North Hill Park",
+                "parkAddr": "1116 Andover Rd (Rear)",
+                "prkAcreage": 0.6026351444710637,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Arnold Sumpter Park",
+                "parkAddr": "240 Laurens St",
+                "prkAcreage": 2.974140734411503,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Asbury Park",
+                "parkAddr": "1322 Asbury Rd",
+                "prkAcreage": 2.7989285490963964,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Ash Street Community Garden",
+                "parkAddr": "3509 Ash St",
+                "prkAcreage": 0.10608573565817406,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Atlantic Avenue Park",
+                "parkAddr": "2304 Atlantic Ave",
+                "prkAcreage": 1.6110854683852527,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "B & O Museum Park",
+                "parkAddr": "906 W Pratt St",
+                "prkAcreage": 0.47926169344961678,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "B & O Slope Park",
+                "parkAddr": "1400 Cathedral St",
+                "prkAcreage": 0.91728513853299865,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Baltimore Immigration Memorial Park",
+                "parkAddr": "Hull Street at Inner Harbor",
+                "prkAcreage": 0.7304624876113035,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "UA Locust Point Holdings LLC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Barbara & Parkwood Park",
+                "parkAddr": "5101 Mayview Ave",
+                "prkAcreage": 6.8289557928602,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Barclay Oliver Garden",
+                "parkAddr": "400-404 E Oliver St",
+                "prkAcreage": 0.059724422426725592,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Barclay Park",
+                "parkAddr": "1719 Barclay St",
+                "prkAcreage": 0.21389335039906227,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "CITY ARTS II LIMITED PARTNERSHIP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Battle Monument Park",
+                "parkAddr": "E Lexington St & N Calvert St",
+                "prkAcreage": 0.19762072269366238,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Mayor & City Council",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Bedford Square",
+                "parkAddr": "Bedford Pl & St Paul St",
+                "prkAcreage": 0.081780370703634947,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Guilford Association",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Belnord Square Park",
+                "parkAddr": "2800 Pulaski Hwy",
+                "prkAcreage": 1.1059705141209395,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Belvedere & Sunset Street Park",
+                "parkAddr": "W Belvedere & Suset Rd",
+                "prkAcreage": 0.17217693992027222,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Belvedere Forest",
+                "parkAddr": "700 E Belvedere",
+                "prkAcreage": 0.47730407896368604,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Betty Hyatt Park",
+                "parkAddr": "1710 E Baltimore St",
+                "prkAcreage": 1.7589456748484902,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Bishop Square Park",
+                "parkAddr": "W University Ave & N Charles St",
+                "prkAcreage": 0.88242404498298488,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "BLISS Meadows",
+                "parkAddr": "5105 Plainfield Ave",
+                "prkAcreage": 2.3019397796078858,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Bocek Park",
+                "parkAddr": "3000 E Madison St",
+                "prkAcreage": 16.817195381245583,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Bonview Park",
+                "parkAddr": "3800 Sinclair Ln (Rear)",
+                "prkAcreage": 0.38161919463178273,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Boone Street Commons",
+                "parkAddr": "2100 Boone St",
+                "prkAcreage": 0.15212488952114864,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Boston Street Pier Park",
+                "parkAddr": "2601 Boston St",
+                "prkAcreage": 0.72625053406067752,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Brentwood Commons",
+                "parkAddr": "1816 Brentwood Ave",
+                "prkAcreage": 0.078666603721199269,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Briscoe Park",
+                "parkAddr": "1441 E 28th St",
+                "prkAcreage": 1.0143568846684836,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Broadway East Park",
+                "parkAddr": "1510 N Gay St",
+                "prkAcreage": 0.97022736705669566,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Broadway Market Square",
+                "parkAddr": "1641 Lancaster St",
+                "prkAcreage": 0.75118661772471917,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Mayor & City Council",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Broadway Pier",
+                "parkAddr": "920 S Broadway",
+                "prkAcreage": 0.2612458680913764,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Department of Docks & Wharves",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Bucknell & Moores Park",
+                "parkAddr": "5400 Bucknell Rd",
+                "prkAcreage": 0.3340471911337764,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Buena Vista Park",
+                "parkAddr": "4001 Buena Vista Ave",
+                "prkAcreage": 2.8246216306806406,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Burdick Park",
+                "parkAddr": "6300 Walther Ave",
+                "prkAcreage": 11.029662969560432,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "C.C. Jackson Park",
+                "parkAddr": "4910 Park Heights Ave",
+                "prkAcreage": 9.74763293790178,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Calvert & Federal Park",
+                "parkAddr": "1601 N Calvert St",
+                "prkAcreage": 0.24851675894003911,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Calvert Street Park",
+                "parkAddr": "2201 N Calvert St",
+                "prkAcreage": 1.3264736652248725,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Candy Stripe Park",
+                "parkAddr": "3700 Cottage Ave (Rear)",
+                "prkAcreage": 0.53308823140662953,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Canton Soccer Park",
+                "parkAddr": "3201 Toone St",
+                "prkAcreage": 3.5013354485314752,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Canton Square",
+                "parkAddr": "1198 S Linwood Ave",
+                "prkAcreage": 0.34315249861874103,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Canton Square Homeowners",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Canton Waterfront Park",
+                "parkAddr": "3001 Boston St",
+                "prkAcreage": 8.55996826945001,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Carlton Street Park",
+                "parkAddr": "115 S Carlton St",
+                "prkAcreage": 0.12866476316387532,
+                "parkClass": "Special Use - Facility",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Caroline & Hoffman Park",
+                "parkAddr": "1351 N Eden St",
+                "prkAcreage": 1.0463054391219297,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Carroll & Archer Park",
+                "parkAddr": "838 Carroll St",
+                "prkAcreage": 0.10840820477694918,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Carroll Park",
+                "parkAddr": "1500 Washington Blvd",
+                "prkAcreage": 155.13150419014585,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Castle Street Park",
+                "parkAddr": "2025 E Fairmount Ave",
+                "prkAcreage": 0.68162225854104985,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Catherine Street Park",
+                "parkAddr": "2311 Ashton St",
+                "prkAcreage": 2.1855452282919052,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Catonsville Short Line Park",
+                "parkAddr": "S Beechfield Ave & S College Rd",
+                "prkAcreage": 9.7895737593875012,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Center Plaza",
+                "parkAddr": "110 W Fayette St",
+                "prkAcreage": 1.6856650595888865,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Charles M. Halcott Square",
+                "parkAddr": "104 S Duncan St",
+                "prkAcreage": 0.088486473362564017,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Charles Plaza",
+                "parkAddr": "100 N Charles St",
+                "prkAcreage": 1.1103795345202669,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Chestnut Hill Park",
+                "parkAddr": "601 Chestnut Hill Ave",
+                "prkAcreage": 0.38122529176385339,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Chinquapin Run Park",
+                "parkAddr": "6000 Chinquapin Pkwy",
+                "prkAcreage": 80.970652179947137,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "City Springs Park",
+                "parkAddr": "1600 E Baltimore St",
+                "prkAcreage": 3.8453908778829464,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Classen & Park Heights Park",
+                "parkAddr": "4307 Reisterstown Rd",
+                "prkAcreage": 1.2640368113748333,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Clifton Park",
+                "parkAddr": "2801 Harford Rd",
+                "prkAcreage": 246.17913693685279,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Cloverdale Park",
+                "parkAddr": "2556 Druid Hill Ave",
+                "prkAcreage": 1.7000832293780022,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Coldstream Park",
+                "parkAddr": "1401 Filmore St",
+                "prkAcreage": 3.4460140139302915,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Collington Square Park",
+                "parkAddr": "2131 E Hoffman St",
+                "prkAcreage": 5.6577252036479013,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Columbus Park",
+                "parkAddr": "300 President St",
+                "prkAcreage": 0.86627455948227039,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "Waterfront Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Congressional Medal Of Honor Traffic Island",
+                "parkAddr": "1100 Park Ave",
+                "prkAcreage": 0.42109355341014842,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Contee-Parago Park",
+                "parkAddr": "280 Dolphin St",
+                "prkAcreage": 0.32637659670558217,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Conway Street Park",
+                "parkAddr": "601 W Conway St",
+                "prkAcreage": 2.1185668439396088,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Cotwood Place Traffic Island",
+                "parkAddr": "3401 Cotwood Pl",
+                "prkAcreage": 0.13377743510513662,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Courthouse Plaza",
+                "parkAddr": "E Lexington St & Saint Paul St",
+                "prkAcreage": 0.20730958633413049,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Cromwell Steet Park",
+                "parkAddr": "301 E Cromwell St",
+                "prkAcreage": 0.35947985563697743,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Cumberland & Carey Park",
+                "parkAddr": "1641 N Carey St",
+                "prkAcreage": 1.1841178390251443,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Curtis Bay Park",
+                "parkAddr": "4416 Curtis Ave",
+                "prkAcreage": 2.2366998546254027,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Cylburn Arboretum",
+                "parkAddr": "4915 Greenspring Ave",
+                "prkAcreage": 237.57008023483036,
+                "parkClass": "Special Use - Facility",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Daisy Field",
+                "parkAddr": "N Monastery Ave & N Hilton St",
+                "prkAcreage": 28.001726983241831,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Darley Park",
+                "parkAddr": "Harford Rd & Normal Ave",
+                "prkAcreage": 0.62124800075817121,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Desoto Park",
+                "parkAddr": "1600 Desoto Rd",
+                "prkAcreage": 6.445192887156808,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Dewees Park",
+                "parkAddr": "5501 Ivanhoe Ave",
+                "prkAcreage": 15.838210060115625,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Douglas R. Morrison Park",
+                "parkAddr": "1719 Park Ave (Rear)",
+                "prkAcreage": 0.072681481626474753,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Druid Hill Park",
+                "parkAddr": "900 Druid Park Lake Dr",
+                "prkAcreage": 607.34530223480738,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Duncan Street Miracle Garden",
+                "parkAddr": "1800 N Duncan St",
+                "prkAcreage": 0.66991364010203,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Dypski Park",
+                "parkAddr": "1225 S Ellwood Ave",
+                "prkAcreage": 2.9177922209890057,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Eager Park",
+                "parkAddr": "929 N Wolfe St",
+                "prkAcreage": 4.6652619972404281,
+                "parkClass": "Alternate Provider - Neighborhood Park",
+                "parkOprtr": "Eastern Baltimore Development INC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Easterwood Park",
+                "parkAddr": "1522 N Bentalou St",
+                "prkAcreage": 7.8192874948660922,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Eastwood Community Park",
+                "parkAddr": "400 Quinton St",
+                "prkAcreage": 3.159082268563195,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Eden & Eager Park",
+                "parkAddr": "911 N Eden St",
+                "prkAcreage": 0.71587785787408453,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Edgecombe Park",
+                "parkAddr": "2601 Edgecombe Cir N",
+                "prkAcreage": 5.4899865772129077,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Edgewood / Lyndhurst Park",
+                "parkAddr": "835 Allendale St",
+                "prkAcreage": 7.2579222703023936,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Elgin Park",
+                "parkAddr": "2821 Gwynns Falls Pkwy",
+                "prkAcreage": 1.2162930585647271,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Elijah's Park",
+                "parkAddr": "300 Mission Blvd",
+                "prkAcreage": 0.67164363000715188,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Ellwood Avenue Park",
+                "parkAddr": "420 N Ellwood Ave",
+                "prkAcreage": 5.8582922844904424,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Elm Park",
+                "parkAddr": "3416 Elm Ave",
+                "prkAcreage": 0.26346094453600616,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Elmley Avenue Park",
+                "parkAddr": "3347 Cliftmont Ave (Rear)",
+                "prkAcreage": 1.4087975786265245,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Eutaw Place Median Park",
+                "parkAddr": "1200 - 2000 Eutaw Pl",
+                "prkAcreage": 5.4428262637560483,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Evesham Avenue Park",
+                "parkAddr": "Northern Pkwy & Clearspring Rd",
+                "prkAcreage": 4.1138337979480726,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "F. Scott Fitzgerald Park",
+                "parkAddr": "1627 Bolton St",
+                "prkAcreage": 0.29929247994319041,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Fairwood Forest",
+                "parkAddr": "5800-5900 Fairwood Ave",
+                "prkAcreage": 3.2771457434288251,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Faith Lane Community Park",
+                "parkAddr": "1107 N Bond St",
+                "prkAcreage": 0.87623515195419277,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Farring Baybrook Park",
+                "parkAddr": "4501 Fairing Ct",
+                "prkAcreage": 91.184589610449521,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Fawcett & Hampden Park",
+                "parkAddr": "401 Fawcett St",
+                "prkAcreage": 0.12499642289504669,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Federal Hill Park",
+                "parkAddr": "300 Warren Ave",
+                "prkAcreage": 10.638483702170458,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Ferry Bar Park",
+                "parkAddr": "2700 Light St",
+                "prkAcreage": 0.56982891863174834,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Florence Cummins Park",
+                "parkAddr": "2501 Maisel St",
+                "prkAcreage": 4.3685195949675419,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Flowerton Road Park",
+                "parkAddr": "4249 Flowerton Rd (Rear)",
+                "prkAcreage": 0.29031599851374346,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Forest Park Golf Course",
+                "parkAddr": "2900 Hillsdale Rd",
+                "prkAcreage": 180.70677054565348,
+                "parkClass": "Special Use - Facility",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Forrest Street Park",
+                "parkAddr": "1100 Forrest St Park",
+                "prkAcreage": 0.26596458434571263,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Fort Armistead Park",
+                "parkAddr": "4000 Hawkins Point Rd",
+                "prkAcreage": 37.417507772543438,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Fort Holabird Park",
+                "parkAddr": "6401 Beckley St",
+                "prkAcreage": 45.80370541647067,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Fort McHenry",
+                "parkAddr": "2400 E Fort Ave",
+                "prkAcreage": 46.719567992592673,
+                "parkClass": "Alternate Provider - Citywide Park",
+                "parkOprtr": "National Park Service",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Fox Street Park",
+                "parkAddr": "310 W 28th St",
+                "prkAcreage": 0.046102366807253908,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Frances Ellen Harper Park",
+                "parkAddr": "1000 N Carrollton Ave",
+                "prkAcreage": 0.92076997664388516,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Francis X. Gallagher Park",
+                "parkAddr": "3350 Dulany St",
+                "prkAcreage": 2.6074306896408324,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Franklin Square Park",
+                "parkAddr": "1301 W Lexington St",
+                "prkAcreage": 2.9403293015196712,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Frederick & Brunswick Traffic Island",
+                "parkAddr": "Frederick Ave and Brunswick St",
+                "prkAcreage": 0.197183390972531,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Garrett Park",
+                "parkAddr": "3560 3rd St",
+                "prkAcreage": 7.7988166351957133,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Gateway Park",
+                "parkAddr": "101 Key Hwy",
+                "prkAcreage": 0.61733860254245987,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Gelston Park",
+                "parkAddr": "Gelston Dr & N Woodington Rd",
+                "prkAcreage": 0.37056467907076857,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "German Park",
+                "parkAddr": "2423 Linden Ave",
+                "prkAcreage": 1.0684099385001138,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Govans Urban Forest",
+                "parkAddr": "5200 York Rd",
+                "prkAcreage": 0.48019133652442231,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Greenmount Park",
+                "parkAddr": "1100 Greenmount Ave",
+                "prkAcreage": 1.5594223855782241,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "1100 GREENMOUNT, LP              ",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Greenspring Avenue Park",
+                "parkAddr": "2336 Druid Park Dr",
+                "prkAcreage": 8.154590285691393,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Guilford Gateway Park",
+                "parkAddr": "E University Pkwy & St Paul St",
+                "prkAcreage": 2.413195887489985,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Guilford Association",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Gwynns Falls / Leakin Park",
+                "parkAddr": "4921 Windsor Mill Rd",
+                "prkAcreage": 993.46428091045811,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Gwynns Falls Trail",
+                "parkAddr": "2781 Wilkens Ave",
+                "prkAcreage": 61.8431612973814,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hadley Square Park",
+                "parkAddr": "5 E 39th St",
+                "prkAcreage": 0.70107539434709465,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hanlon Park",
+                "parkAddr": "2731 N Longwood St",
+                "prkAcreage": 85.24210088773448,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harbor Point Central Plaza",
+                "parkAddr": "1310 Point St",
+                "prkAcreage": 0.82105189162457148,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Waterfront Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem & Dennison Park",
+                "parkAddr": "3421 Harlem Ave",
+                "prkAcreage": 0.64604302308449679,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Avenue Pocket Park",
+                "parkAddr": "833-837 Harlem Ave",
+                "prkAcreage": 0.11213468567692512,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park A 84",
+                "parkAddr": "1808 1/2 W Lanvale St",
+                "prkAcreage": 0.22000114246437247,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park B 85",
+                "parkAddr": "1725 W Lafayette Ave",
+                "prkAcreage": 0.52780961077949617,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park C 86",
+                "parkAddr": "823 N Mount St",
+                "prkAcreage": 0.51871793406356959,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Department of Public Works (Sanitation)",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park D 87",
+                "parkAddr": "1511 W Lafayette Ave",
+                "prkAcreage": 0.29264740961554275,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park E 89",
+                "parkAddr": "1308 W Lanvale St",
+                "prkAcreage": 0.41753371690440966,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park F 90",
+                "parkAddr": "1215 W Lafayette Ave",
+                "prkAcreage": 0.248046930423221,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park H 96",
+                "parkAddr": "1801 W Lanvale St",
+                "prkAcreage": 0.2459193915417334,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park I 97",
+                "parkAddr": "702 N Mount St",
+                "prkAcreage": 0.48782729774843969,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park K 101",
+                "parkAddr": "1300 Harlem Ave",
+                "prkAcreage": 0.25430880630368735,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park L 102",
+                "parkAddr": "1201 W Lanvale St",
+                "prkAcreage": 0.34705506330035807,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park M 103",
+                "parkAddr": "1120 Harlem Ave",
+                "prkAcreage": 0.31978036043858127,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park N 104",
+                "parkAddr": "711 N Arlington Ave",
+                "prkAcreage": 0.81765845545186522,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park P 110",
+                "parkAddr": "610 N Vincent St",
+                "prkAcreage": 0.20818133125014091,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park Q 112",
+                "parkAddr": "600 Block Woodyear St",
+                "prkAcreage": 0.65818409635516328,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park R 113",
+                "parkAddr": "1211 Harlem Ave",
+                "prkAcreage": 0.56455879572497936,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park S 114",
+                "parkAddr": "1100 Edmondson Ave",
+                "prkAcreage": 0.37815141012093734,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park U 120",
+                "parkAddr": "1820 Lauretta Ave",
+                "prkAcreage": 0.63806499907605685,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park V 121",
+                "parkAddr": "1724 W Franklin St",
+                "prkAcreage": 0.77083018659360625,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park W 122",
+                "parkAddr": "513 N Mount St",
+                "prkAcreage": 0.64120415957430843,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park X 123",
+                "parkAddr": "529 N Gilmor St",
+                "prkAcreage": 0.58904051154732551,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park ZA 125",
+                "parkAddr": "1302 W Franklin St",
+                "prkAcreage": 0.53500215790229255,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park ZB 126",
+                "parkAddr": "1201 Edmondson Ave",
+                "prkAcreage": 0.32162676964053372,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Inner Block Park ZC 127",
+                "parkAddr": "1122 1/2 W Franklin St",
+                "prkAcreage": 0.5563372723821709,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harlem Square Park",
+                "parkAddr": "1500 Edmondson Ave",
+                "prkAcreage": 3.8848026232882975,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Harwood Avenue Park",
+                "parkAddr": "420 E 27th St",
+                "prkAcreage": 0.36642679408585194,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Heath Street Park",
+                "parkAddr": "1701 S Charles St",
+                "prkAcreage": 0.10857184355969081,
+                "parkClass": "Green Space - Garden",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Helen Mackall Park",
+                "parkAddr": "600 Braddish Ave",
+                "prkAcreage": 3.0851811188151164,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Henrietta Lacks Educational Park",
+                "parkAddr": "1002 Harford Ave",
+                "prkAcreage": 1.7251996493297641,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Henry H. Garnet Park",
+                "parkAddr": "415 W Lafayette Ave",
+                "prkAcreage": 0.49367140074384608,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Henry Street Park",
+                "parkAddr": "1240 Henry St",
+                "prkAcreage": 0.311316044704176,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "HEPP Park",
+                "parkAddr": "2300 Westfield Ave",
+                "prkAcreage": 5.3331287909266294,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Herring Run Park",
+                "parkAddr": "Harford Rd & Argonne Dr",
+                "prkAcreage": 387.91016004988705,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hidden Harvest Farm",
+                "parkAddr": "1825 N Calvert St",
+                "prkAcreage": 0.39163781246084189,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hillen Triangle",
+                "parkAddr": "3201 Hillen Rd",
+                "prkAcreage": 1.6984954661587808,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hillside Park",
+                "parkAddr": "4799 Falls Rd",
+                "prkAcreage": 20.289891353113813,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "Hillside Park, Inc",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hilton Park",
+                "parkAddr": "3100 Phelps La",
+                "prkAcreage": 8.4681474394247669,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hoes Heights Park",
+                "parkAddr": "1024 W 43rd St",
+                "prkAcreage": 0.45227886532409167,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Holocaust Memorial Park",
+                "parkAddr": "500 E Lombard St",
+                "prkAcreage": 1.2008775582951579,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Board of Trustees of the New Community College",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hooper & Rockrose Park",
+                "parkAddr": "2020 Rockrose Ave",
+                "prkAcreage": 8.4341274933970727,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hopkins Plaza",
+                "parkAddr": "110 W Lombard St",
+                "prkAcreage": 2.0199546416288121,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Howard St. Park",
+                "parkAddr": "N Howard St and Dolphin St",
+                "prkAcreage": 0.07399550748884795,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Howard's Park",
+                "parkAddr": "310 W Centre St",
+                "prkAcreage": 0.62887861195639094,
+                "parkClass": "Special Use - Facility",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hudson & Potomac Street Park",
+                "parkAddr": "903 S Curley St",
+                "prkAcreage": 0.080972818799295868,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hull Street Park",
+                "parkAddr": "900 Hull St",
+                "prkAcreage": 0.069882972067498772,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Hyde Park",
+                "parkAddr": "3214 Wylie Ave",
+                "prkAcreage": 0.87417143956052,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Indiana Ave Park",
+                "parkAddr": "2810 Indiana Ave",
+                "prkAcreage": 1.0597024709695881,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Irvin Luckman Park",
+                "parkAddr": "2809 Glen Ave",
+                "prkAcreage": 6.0996740218157344,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Irvington Park",
+                "parkAddr": "342 Martingale Ave",
+                "prkAcreage": 12.517809131018655,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Jack Paulsen Park",
+                "parkAddr": "4700 Reisterstown Rd",
+                "prkAcreage": 6.7267690871234471,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Janney Street Park",
+                "parkAddr": "140 N Janney St",
+                "prkAcreage": 0.38345933204602217,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP/DHCD",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "John E. Howard Park",
+                "parkAddr": "2201 Linden Ave",
+                "prkAcreage": 1.522930170423856,
+                "parkClass": "Alternate Provider - Neighborhood Park",
+                "parkOprtr": "Baltimore City Public Schools",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "John Street Park",
+                "parkAddr": "1309 John St",
+                "prkAcreage": 0.15906933148201335,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "1300 John Street Residents",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Johnston Square Park",
+                "parkAddr": "800 E Biddle St",
+                "prkAcreage": 3.0180528138211344,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Jones Falls Trail",
+                "parkAddr": "3900 Clipper Rd",
+                "prkAcreage": 15.912246164349584,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Joseph E. Lee Park",
+                "parkAddr": "6200 E Pratt St",
+                "prkAcreage": 24.318318723526055,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Kevin & Woodridge Park",
+                "parkAddr": "4210 Woodridge Rd",
+                "prkAcreage": 0.58259789919539073,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Keyes Park",
+                "parkAddr": "3401 Taylor Ave",
+                "prkAcreage": 13.569523746391695,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Keyworth Ave Park",
+                "parkAddr": "2610 Keyworth Ave (Rear)",
+                "prkAcreage": 0.19887696079787667,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Kimberleligh Road Park",
+                "parkAddr": "4714 Kimberleigh Rd",
+                "prkAcreage": 0.27516198330847136,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "King & Kennedy Park",
+                "parkAddr": "2209 Hunter St",
+                "prkAcreage": 0.26626403202500104,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Kirby Lane Park",
+                "parkAddr": "1822-1828 W Saratoga St ",
+                "prkAcreage": 0.17869790013346135,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lady Baltimore Park",
+                "parkAddr": "Mount Royal Ter & Lennox St",
+                "prkAcreage": 1.9168792685332305,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lafayette & Aiken Park",
+                "parkAddr": "1800 Aiken St",
+                "prkAcreage": 0.15917311153658695,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lafayette & Payson Park",
+                "parkAddr": "2001 W Lafayette Ave",
+                "prkAcreage": 0.39935148289712041,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lafayette Square Park",
+                "parkAddr": "816 N Arlington Ave",
+                "prkAcreage": 3.3417876323212443,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lakeland Park",
+                "parkAddr": "2761 Wegworth La",
+                "prkAcreage": 12.549966553157857,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lanvale Triangle Park",
+                "parkAddr": "117 W Lanvale St",
+                "prkAcreage": 0.098493261144246877,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Bolton Hill Community Association",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Latrobe Park",
+                "parkAddr": "1529 Fort Ave",
+                "prkAcreage": 18.05559086513297,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lehigh & Gough Park",
+                "parkAddr": "4500 Gough St",
+                "prkAcreage": 0.086319605061479052,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Liberty Park Dog Walk",
+                "parkAddr": "N Liberty St & W Fayette St",
+                "prkAcreage": 0.17361822772060506,
+                "parkClass": "Alternate Provider - Special Use - Facility",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Liberty Square Park",
+                "parkAddr": "2804-2810 Reisterstown Rd",
+                "prkAcreage": 0.30955919627937184,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Light Street City Farm",
+                "parkAddr": "1640 Light St",
+                "prkAcreage": 0.10765345335944532,
+                "parkClass": "Green Space - Garden",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lion Park",
+                "parkAddr": "333 W Lanvale St",
+                "prkAcreage": 0.59797314012200986,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "The Atrium Association",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Little Eager Park",
+                "parkAddr": "2316 E Eager St",
+                "prkAcreage": 1.0211525692072081,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Little Lithuania Park",
+                "parkAddr": "836 Hollins St",
+                "prkAcreage": 0.78822771564715055,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Lower Gwynns Falls Park",
+                "parkAddr": "525 Hurley Ave",
+                "prkAcreage": 16.089876646337782,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Luzerne Avenue Park",
+                "parkAddr": "2601 E Biddle St (rear)",
+                "prkAcreage": 0.62546563305155189,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Madison & Whitelock Park",
+                "parkAddr": "2325 Madison Ave",
+                "prkAcreage": 0.3672486166908927,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Madison Square Park",
+                "parkAddr": "1050 N Caroline St",
+                "prkAcreage": 4.6256038015279666,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Maisel Street Park",
+                "parkAddr": "1900 Maisel St",
+                "prkAcreage": 6.8549575014751838,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Maple Leaf Park",
+                "parkAddr": "709 W North Ave",
+                "prkAcreage": 1.2949058467327768,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Margaret Brent Park",
+                "parkAddr": "100 E 26th St",
+                "prkAcreage": 0.71038314807441394,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "CSX Transportation INC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Maryland Zoo",
+                "parkAddr": "1 Safari Pl",
+                "prkAcreage": 125.07533069792377,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "Maryland Zoo",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Masonville Cove Environmental Center",
+                "parkAddr": "1000 Frankfurst Ave",
+                "prkAcreage": 35.41321591087145,
+                "parkClass": "Alternate Provider - Special Use - Facility",
+                "parkOprtr": "State of Maryland",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "McAllister Park",
+                "parkAddr": "1800 Barclay St (Rear)",
+                "prkAcreage": 0.30190336294102171,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "McKean Avenue Park",
+                "parkAddr": "1500 McKean Ave",
+                "prkAcreage": 0.48393992807312425,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "McKeldin Plaza",
+                "parkAddr": "501 E Pratt St",
+                "prkAcreage": 1.7268090440201092,
+                "parkClass": "Civic Space",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "McKim Park",
+                "parkAddr": "1200 E Baltimore St",
+                "prkAcreage": 1.4407580532987621,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "McMechen & Etting Park",
+                "parkAddr": "520 McMechen St",
+                "prkAcreage": 0.88140641501478445,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Memorial Stadium Park",
+                "parkAddr": "1000 E 33rd St",
+                "prkAcreage": 0.7764513413048203,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Stadium Place Association INC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Middle Branch Park",
+                "parkAddr": "3301 Waterview Ave",
+                "prkAcreage": 96.284248467299676,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Midway Park",
+                "parkAddr": "2226 Kirk Ave",
+                "prkAcreage": 0.45497880021655485,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mighty Park",
+                "parkAddr": "3041 Stafford St",
+                "prkAcreage": 1.1546557449355286,
+                "parkClass": "Alternate Provider - Neighborhood Park",
+                "parkOprtr": "GWYNNS FALLS BUSINESS AND HOMEOWNERS ASSOCIATION, INC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Miles Avenue Park",
+                "parkAddr": "2657 Miles Ave",
+                "prkAcreage": 0.065747097194952364,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Milton Preston Peace Park",
+                "parkAddr": "2500 E Preston St",
+                "prkAcreage": 0.05321543588874008,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Montebello Park",
+                "parkAddr": "2920 Harford Rd",
+                "prkAcreage": 0.94230272772414558,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Montpelier & 30th Street Park",
+                "parkAddr": "801 Montpelier St (Rear)",
+                "prkAcreage": 1.4583668821692719,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Moore's Run Park",
+                "parkAddr": "4901 Denview Way",
+                "prkAcreage": 68.860326991255278,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Morrell Park",
+                "parkAddr": "2415 Tolley St",
+                "prkAcreage": 14.526588825859683,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mosher Street Park",
+                "parkAddr": "1427 Eutaw Pl",
+                "prkAcreage": 0.19702140003932825,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Transportation",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mosher, Franklintown & Rosedale",
+                "parkAddr": "N Franklintown Rd & Mosher St",
+                "prkAcreage": 1.0346183769391624,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mount Clare Street Community Garden",
+                "parkAddr": "1017 Boyd St",
+                "prkAcreage": 0.19763039254384845,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mount Olivet & Phelps Lane",
+                "parkAddr": "2905 W Baltimore St",
+                "prkAcreage": 6.0722426421933831,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mount Pleasant Golf Course",
+                "parkAddr": "6131 Hillen Rd",
+                "prkAcreage": 160.2038941581082,
+                "parkClass": "Special Use - Facility",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mount Pleasant Park",
+                "parkAddr": "Perring Pkwy & Echodale Ave",
+                "prkAcreage": 42.20229724850185,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mount Pleasant Woods",
+                "parkAddr": "6100 Hillen Rd",
+                "prkAcreage": 48.543656065727447,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mount Vernon Children's Park",
+                "parkAddr": "801 N Calvert St",
+                "prkAcreage": 0.15927170802148222,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mount Vernon Square Park",
+                "parkAddr": "1 W Mt Vernon Pl",
+                "prkAcreage": 2.3245121511263771,
+                "parkClass": "Civic Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mullan Park",
+                "parkAddr": "4000 Old York Rd",
+                "prkAcreage": 1.0661466354705125,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Mund Park",
+                "parkAddr": "2323 Greenmount Ave",
+                "prkAcreage": 1.9191671030461503,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "N.M.N.",
+                "parkAddr": "1041 E Northern Pkwy (Rear)",
+                "prkAcreage": 0.56172690977309625,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Nathaniel McFadden Park",
+                "parkAddr": "500 N Central Ave",
+                "prkAcreage": 1.3110328531047146,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Newington Avenue Park",
+                "parkAddr": "699 Newington Ave",
+                "prkAcreage": 0.11079111578322269,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "North & Woodbrook Park",
+                "parkAddr": "1400 W North Ave",
+                "prkAcreage": 0.15713630588376906,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "North Duncan Street Community Garden",
+                "parkAddr": "502 N Duncan St",
+                "prkAcreage": 0.024711323292346619,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "North Harford Park",
+                "parkAddr": "6800 Hamlet Ave",
+                "prkAcreage": 9.0877729777967442,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Northwest Park",
+                "parkAddr": "2101 W Rogers Ave",
+                "prkAcreage": 47.576367989810173,
+                "parkClass": "Alternate Provider - Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Northwood Baseball League",
+                "parkAddr": "1801 Argonne Dr",
+                "prkAcreage": 5.2521562939402751,
+                "parkClass": "Alternate Provider - Neighborhood Park",
+                "parkOprtr": "Northwood Baseball League",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Oakenshawe Green Space",
+                "parkAddr": "3400 Barclay St",
+                "prkAcreage": 0.34428572321685424,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "O'Donnell Square Park",
+                "parkAddr": "1021 S Linwood Ave",
+                "prkAcreage": 0.66268337237588115,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Oliver Park",
+                "parkAddr": "1301 E Lanvale St",
+                "prkAcreage": 1.3833813232697674,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Orangeville Park",
+                "parkAddr": "1000 N Janney St",
+                "prkAcreage": 0.30883453219464835,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Paca Street Park",
+                "parkAddr": "2640 S Paca St",
+                "prkAcreage": 6.0690406108151143,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pall Mall & Shirley",
+                "parkAddr": "3902 Pall Mall Rd",
+                "prkAcreage": 0.52067459610651912,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Park Avenue Median Park",
+                "parkAddr": "1600 - 2200 Park Ave",
+                "prkAcreage": 1.0893663124136468,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Patterson Park",
+                "parkAddr": "200 S Linwood Ave",
+                "prkAcreage": 138.6573848145305,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Paul Povlock Memorial Park",
+                "parkAddr": "1700 Hunter St",
+                "prkAcreage": 0.20996580823109054,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pauline Faunteroy",
+                "parkAddr": "1335 N Stricker St",
+                "prkAcreage": 3.0656514820624605,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pearlstone Park",
+                "parkAddr": "1001 N Howard St",
+                "prkAcreage": 2.1674400123887376,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Penhurst Park",
+                "parkAddr": "4004 Penhurst Ave",
+                "prkAcreage": 1.3893397708707427,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Penn & Melvin Street Park",
+                "parkAddr": "655 Melvin Dr",
+                "prkAcreage": 0.35337534187420583,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pennsylvania Triangle Park",
+                "parkAddr": "2000 Pennsylvania Ave",
+                "prkAcreage": 0.58986498957779177,
+                "parkClass": "Civic Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pentwood Park",
+                "parkAddr": "1500 Pentwood Rd",
+                "prkAcreage": 2.0765223964426172,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Perkins Spring Square Park",
+                "parkAddr": "Myrtle Ave & Murphy LN",
+                "prkAcreage": 1.3817022464820603,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "HABC / Heritage Crossing Site, LLC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Perring Parkway / Pioneer Drive",
+                "parkAddr": "6301 Perring Pkwy",
+                "prkAcreage": 7.7999258616654226,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pier V Waterfront Garden",
+                "parkAddr": "719 Eastern Ave",
+                "prkAcreage": 1.1909281409478647,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pierce's Park",
+                "parkAddr": "720 Eastern Ave",
+                "prkAcreage": 0.85791926559306686,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pigtown Horseshoe Pit",
+                "parkAddr": "1217 Bayard St",
+                "prkAcreage": 0.019854869200226135,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pimlico Park",
+                "parkAddr": "3425 Trainor Ave",
+                "prkAcreage": 6.5162218786921295,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pleasant Place Park",
+                "parkAddr": "3901 Pleasant Pl",
+                "prkAcreage": 0.4022015767640269,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Point Park",
+                "parkAddr": "1400 Point St",
+                "prkAcreage": 4.5161238001773736,
+                "parkClass": "Alternate Provider - Neighborhood Park",
+                "parkOprtr": "Waterfront Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Pope John Paul II Prayer Garden",
+                "parkAddr": "W Franklin St & N Charles St",
+                "prkAcreage": 0.12289096953702781,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Trustees of the Catholic Cathedral Church of Baltimore",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Poplar Hill Park",
+                "parkAddr": "Bellemore Rd & Falls Rd",
+                "prkAcreage": 0.68984764559523315,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Poplar Hill Parks INC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Poplar Terrace Park",
+                "parkAddr": "3001 Poplar Ter",
+                "prkAcreage": 0.088436316305287366,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Powder Mill Park",
+                "parkAddr": "5700 Liberty Heights & Perring Pkwy",
+                "prkAcreage": 77.411313482329064,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "President & Pratt Street Park",
+                "parkAddr": "S President St & E Pratt St",
+                "prkAcreage": 0.44612692184323249,
+                "parkClass": "Alternate Provider - Citywide Park",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Preston 2K Gardens",
+                "parkAddr": "2031 Ellsworth St",
+                "prkAcreage": 0.18890659641474172,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Preston Gardens Park",
+                "parkAddr": "200 St Paul Pl",
+                "prkAcreage": 2.780885082218651,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Queensbury Park",
+                "parkAddr": "3009 Spaulding Ave (Rear)",
+                "prkAcreage": 1.1726893719165981,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Racheal Wilson Park",
+                "parkAddr": "145 S Calverton Rd",
+                "prkAcreage": 0.70855961662339861,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Radecke Park",
+                "parkAddr": "5602 Radecke Ave",
+                "prkAcreage": 15.966667535475473,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Rash Field",
+                "parkAddr": "300 Key Hwy",
+                "prkAcreage": 7.2687031582221371,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "Waterfront Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Raven's Walk",
+                "parkAddr": "W Lee St and S Eutaw St",
+                "prkAcreage": 3.7047111371437147,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Maryland Stadium Authority",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Reedbird Park",
+                "parkAddr": "201 Reedbird Ave",
+                "prkAcreage": 40.710766126893176,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Remington Village Green",
+                "parkAddr": "2812-2822 Fox St",
+                "prkAcreage": 0.10209024076099278,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Reservoir Hill Park",
+                "parkAddr": "751 Reservoir St",
+                "prkAcreage": 0.38435542125297328,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Reverend Quille Park",
+                "parkAddr": "502 Presstman St",
+                "prkAcreage": 0.30251863904218834,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "National Railroad Passenger Corporation",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Reverend William Brown Park",
+                "parkAddr": "930-938 E Preston St",
+                "prkAcreage": 0.13646157005986534,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Ridgley's Cove",
+                "parkAddr": "2100 Haines St",
+                "prkAcreage": 10.23133069439074,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Riverside Park",
+                "parkAddr": "301 E Randall St",
+                "prkAcreage": 20.160270062720198,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Robert & Mcculloh Park",
+                "parkAddr": "424 Robert St",
+                "prkAcreage": 0.17294962428243504,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Robert C. Marshall Park",
+                "parkAddr": "1201 Pennsylvania Ave",
+                "prkAcreage": 5.8085866487677755,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Roberta's House Meditation Garden",
+                "parkAddr": "900 E North Ave",
+                "prkAcreage": 0.20515973454988765,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Rokeby Road Park",
+                "parkAddr": "4265 Rokeby Rd (Rear)",
+                "prkAcreage": 0.36690881547225618,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Roosevelt Park",
+                "parkAddr": "1201 W 36th St",
+                "prkAcreage": 16.994628824288533,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Rosedale & Belmont Park",
+                "parkAddr": "1403 Rosedale St",
+                "prkAcreage": 0.041970626375195733,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Rosemont Park",
+                "parkAddr": "840 N Franklintown Rd",
+                "prkAcreage": 0.5809484240885866,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Rozena Ridgley Park",
+                "parkAddr": "1511 Mucculloh St",
+                "prkAcreage": 0.19250373222724415,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Russell Street Park",
+                "parkAddr": "Russell St & Washington Blvd",
+                "prkAcreage": 0.58980409035396919,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Maryland Stadium Authority",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Rutter's Mill Park",
+                "parkAddr": "1402 Rutter St",
+                "prkAcreage": 0.21219205264854454,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Casmir's Park",
+                "parkAddr": "2719 O'Donnell St",
+                "prkAcreage": 1.6242629323223967,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Charles Park",
+                "parkAddr": "4754 Melbourne Rd (Rear)",
+                "prkAcreage": 1.0770640414393331,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Helena Park",
+                "parkAddr": "6521 Parnell Ave",
+                "prkAcreage": 0.8365780051224132,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Joseph's Park",
+                "parkAddr": "230 Mccurley St",
+                "prkAcreage": 6.45444440980448,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Katherine's Park",
+                "parkAddr": "2001 Druid Hill Ave",
+                "prkAcreage": 0.17764095047454839,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "National Railroad Passenger Corporation",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Leo's Bocce Park",
+                "parkAddr": "902 Stiles St",
+                "prkAcreage": 0.13209070313314336,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Mary & Paca Traffic Island",
+                "parkAddr": "450 St Mary St",
+                "prkAcreage": 0.060230427783485078,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saint Mary's Park",
+                "parkAddr": "606 N Paca St",
+                "prkAcreage": 5.0554455019461386,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Salem Street Park",
+                "parkAddr": "2500 Salem St",
+                "prkAcreage": 0.52100731752632068,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Sally's Garden",
+                "parkAddr": "1210 Mt Royal Ave (Side)",
+                "prkAcreage": 0.049335408115979744,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Maryland Institute College of Art",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Sarah Ann Park",
+                "parkAddr": "1122 W Saratoga St",
+                "prkAcreage": 0.1386678108941263,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Saratoga Gateway Park",
+                "parkAddr": "1800-1820 W Saratoga St",
+                "prkAcreage": 0.19626698272874724,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Schroeder & Lombard Park",
+                "parkAddr": "100 S Schroeder St",
+                "prkAcreage": 0.1608250424644378,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Sherwood Gardens",
+                "parkAddr": "Stratford Rd & Greenway",
+                "prkAcreage": 6.1757659559580107,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Stratford Green",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Shipley Hill 1",
+                "parkAddr": "2500 Booth St",
+                "prkAcreage": 0.72661051570408064,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Shipley Hill 2",
+                "parkAddr": "2502 Boyd St",
+                "prkAcreage": 0.99748582281406761,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Shirley Avenue Park",
+                "parkAddr": "4001 Reisterstown Rd",
+                "prkAcreage": 0.638606262858793,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Shot Tower",
+                "parkAddr": "701 E Fayette St",
+                "prkAcreage": 1.2895587589086017,
+                "parkClass": "Alternate Provider - Civic Space",
+                "parkOprtr": "Department of General Services",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Silverbell Park",
+                "parkAddr": "5501 Silverbell Ave (Rear)",
+                "prkAcreage": 0.58153158072014677,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Singer Park",
+                "parkAddr": "720 Singer Ave",
+                "prkAcreage": 0.14049095755479354,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Singer Park & Play, INC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Sisson Street Park",
+                "parkAddr": "2701 Sisson St",
+                "prkAcreage": 0.65180911989001789,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Solo Gibbs Park",
+                "parkAddr": "1044 Leadenhall St",
+                "prkAcreage": 4.9738328818434576,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "South Baltimore Little League",
+                "parkAddr": "1101 E Fort Ave",
+                "prkAcreage": 3.8953717112204287,
+                "parkClass": "Alternate Provider - Special Use - Facility",
+                "parkOprtr": "South Baltimore Little League",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Springfield Woods",
+                "parkAddr": "901 Springfield Ave",
+                "prkAcreage": 2.1307749399264888,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Stillmeadow Peace Park",
+                "parkAddr": "5110 Frederick Ave",
+                "prkAcreage": 7.9803750355331653,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Stoney Run Park",
+                "parkAddr": "101 W Cold Spring Ln",
+                "prkAcreage": 27.122304720972597,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Sunken Park",
+                "parkAddr": "Overhill Rd and N Charles St",
+                "prkAcreage": 1.1159466704064371,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Guilford Association",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Swann Park",
+                "parkAddr": "201 W Mccomas St",
+                "prkAcreage": 11.224244935411788,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Thames Street Park",
+                "parkAddr": "1832 Thames St",
+                "prkAcreage": 0.66411804847081013,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "The Little Park",
+                "parkAddr": "St Paul St and St Martins Rd",
+                "prkAcreage": 1.3582913941420136,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Guilford Association",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "The Meadow",
+                "parkAddr": "200 W Lexington St",
+                "prkAcreage": 0.92256157293021357,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Downtown Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "The Secret Garden",
+                "parkAddr": "2010 Park Ave (Rear)",
+                "prkAcreage": 0.10859271079648807,
+                "parkClass": "Alternate Provider - Green Space",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Towanda Park",
+                "parkAddr": "4126 Towanda Ave",
+                "prkAcreage": 9.2318934366538716,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Traci Atkins Park",
+                "parkAddr": "401 S Stricker St",
+                "prkAcreage": 1.7093494885025156,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Ujamaa Cove",
+                "parkAddr": "2101 Boone St",
+                "prkAcreage": 0.25079958873244862,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Umbra Street Park",
+                "parkAddr": "Hudson St and Umbra St",
+                "prkAcreage": 2.0082462111860586,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Transportation",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Under Armour Waterfront Park",
+                "parkAddr": "1020 Hull St",
+                "prkAcreage": 1.5841054532271264,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "UA Locust Point Holdings LLC",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Union Square Park",
+                "parkAddr": "31 S Gilmor St",
+                "prkAcreage": 2.6827703918331882,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Unity Park",
+                "parkAddr": "8 N Fulton Ave",
+                "prkAcreage": 0.19445118592367702,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "UNITY PROPERTIES INC.            ",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "University Square Park",
+                "parkAddr": "W Baltimore St & S Paca St",
+                "prkAcreage": 1.3834206932366451,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "State of Maryland",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Uplands Park",
+                "parkAddr": "4701 Edmondson Ave",
+                "prkAcreage": 35.51113159359025,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Upper Fells Point Community Garden",
+                "parkAddr": "1827 E Pratt St",
+                "prkAcreage": 0.10454913307421418,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Veteran's Park",
+                "parkAddr": "101 N Frederick St",
+                "prkAcreage": 0.53575513229374816,
+                "parkClass": "Civic Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Victorine Q. Adams Memorial Garden",
+                "parkAddr": "Adjacent to 3200 Vickers Rd",
+                "prkAcreage": 0.271992114315936,
+                "parkClass": "Alternate Provider - Green Space - Garden",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Vincent Street Park",
+                "parkAddr": "122 N Vincent St",
+                "prkAcreage": 0.98728901650985867,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Violetville Park",
+                "parkAddr": "1095 Joh Ave",
+                "prkAcreage": 10.916424752314271,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "War Memorial Plaza",
+                "parkAddr": "101 Holliday St",
+                "prkAcreage": 1.3233126382393496,
+                "parkClass": "Civic Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Warner Street Park",
+                "parkAddr": "611 Warner St",
+                "prkAcreage": 0.44551229322500863,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Warwick Avenue Park",
+                "parkAddr": "2 N Warwick Ave",
+                "prkAcreage": 1.047568477984391,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Washington Monument Park",
+                "parkAddr": "699 Washington Pl",
+                "prkAcreage": 0.26368190096011895,
+                "parkClass": "Civic Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Waverly Mini Park",
+                "parkAddr": "2932 Indepence St",
+                "prkAcreage": 0.3025012991970692,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "West Covington Park",
+                "parkAddr": "101 W Cromwell St",
+                "prkAcreage": 9.3733691698347918,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "101 WEST CROMWELL STREET,LLC     ",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "West Hills Park",
+                "parkAddr": "5005 St Gemma Rd",
+                "prkAcreage": 2.3935072406212492,
+                "parkClass": "Alternate Provider - Neighborhood Park",
+                "parkOprtr": "Baltimore County Maryland",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "West Shore Park",
+                "parkAddr": "501 Light St",
+                "prkAcreage": 2.4974344633384593,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "Waterfront Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Western Run Park",
+                "parkAddr": "5800 - 6700 Cross Country Blvd",
+                "prkAcreage": 50.65129949366473,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Wilbur H. Waters Park",
+                "parkAddr": "1600 N Dukeland St",
+                "prkAcreage": 2.5548483928579246,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "William McAbee Park",
+                "parkAddr": "1600 Laurens St",
+                "prkAcreage": 1.4366623151643827,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "William McGill Park",
+                "parkAddr": "2408 Allendale St",
+                "prkAcreage": 0.40418665403167142,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Willow Avenue Park",
+                "parkAddr": "603 Willow Ave",
+                "prkAcreage": 0.7448584138627552,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Wills Park",
+                "parkAddr": "1401 Point St",
+                "prkAcreage": 0.56494940574415509,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Waterfront Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Wilson & Etting Park",
+                "parkAddr": "520 Islamic Way",
+                "prkAcreage": 1.266416885924871,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Wilson Woods",
+                "parkAddr": "1005 E Coldspring Ln",
+                "prkAcreage": 0.51144947390381634,
+                "parkClass": "Alternate Provider - Forest",
+                "parkOprtr": "Baltimore Greenspace",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Windsor Hills Park",
+                "parkAddr": "2905 Lawina Rd",
+                "prkAcreage": 0.50165028400054934,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Windsor Mill Park",
+                "parkAddr": "Holly Ave & Gwynns Falls Pkwy",
+                "prkAcreage": 0.34437602494284192,
+                "parkClass": "Green Space",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Winner Avenue Park",
+                "parkAddr": "5400 Winner Ave",
+                "prkAcreage": 0.30034130753003846,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Wonderground",
+                "parkAddr": "409 E Lanvale St",
+                "prkAcreage": 0.29381586884701544,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Department of Housing & Community Development",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Woodberry Park",
+                "parkAddr": "2200 Druid Park Dr",
+                "prkAcreage": 5.0972908147744729,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Woodberry Woods",
+                "parkAddr": "W Cold Spring Ln & Greenspring Ave",
+                "prkAcreage": 19.306661871092139,
+                "parkClass": "Forest",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Woodbourne Avenue Park",
+                "parkAddr": "1633 Woodbourne Ave",
+                "prkAcreage": 0.82611643278848479,
+                "parkClass": "Mini Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "World Trade Plaza",
+                "parkAddr": "501 Pier 3",
+                "prkAcreage": 0.83112765652667342,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "Waterfront Partnership",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Wyman Park",
+                "parkAddr": "33rd St & Keswick Rd",
+                "prkAcreage": 71.6309168367372,
+                "parkClass": "Citywide Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Wyman Park Dell",
+                "parkAddr": "29th St & Charles St",
+                "prkAcreage": 13.592569339031449,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Yale Heights Park",
+                "parkAddr": "603 Bethnal Rd",
+                "prkAcreage": 1.2327812009982084,
+                "parkClass": "Neighborhood Park",
+                "parkOprtr": "BCRP",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Yellow Bowl Park",
+                "parkAddr": "1234 Greenmount Ave",
+                "prkAcreage": 0.10083729395535408,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Parks & People",
+                "bcrpAmnty": null
+            }
+        },
+        {
+            "attributes": {
+                "parkName": "Your Playground",
+                "parkAddr": "1604 Ellsworth St",
+                "prkAcreage": 0.49868734461513359,
+                "parkClass": "Alternate Provider - Mini Park",
+                "parkOprtr": "Preston Community Development Corporation",
+                "bcrpAmnty": null
+            }
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baltimore Green Space Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Baltimore Green Space Finder</h1>
+    <p>Find parks and green spaces across Baltimore City.</p>
+  </header>
+
+  <main>
+    <h2>Parks</h2>
+        <form id="filters" role="search">
+      <div>
+        <label for="search-name">Search by park name or street</label>
+        <input type="search" id="search-name" autocomplete="off">
+      </div>
+      <div>
+        <label for="filter-type">Park type</label>
+        <select id="filter-type">
+          <option value="">All types</option>
+        </select>
+      </div>
+    </form><p id="status" role="status">Loading parks…</p>
+    <ul id="park-list" role="list"></ul>
+  </main>
+
+  <footer>
+    <p>Data: Baltimore City Department of Recreation and Parks.</p>
+  </footer>
+</body>
+</html>
